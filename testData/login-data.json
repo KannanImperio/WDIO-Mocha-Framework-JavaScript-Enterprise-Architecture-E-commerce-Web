@@ -1,0 +1,30 @@
+{
+    "validUser1": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+    "validUser2": {
+        "username": "locked_out_user",
+        "password": "secret_sauce"
+    },
+    "validUser3": {
+        "username": "problem_user",
+        "password": "secret_sauce"
+    },
+    "validUser4": {
+        "username": "performance_glitch_user",
+        "password": "secret_sauce"
+    },
+    "validUser5": {
+        "username": "error_user",
+        "password": "secret_sauce"
+    },
+    "validUser6": {
+        "username": "visual_user",
+        "password": "secret_sauce"
+    },
+    "invalidUser": {
+        "username": "standard_user",
+        "password": "wrong_password"
+    }
+}
